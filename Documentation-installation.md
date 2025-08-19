@@ -22,3 +22,7 @@ Allez dans la page de NodeJs https://nodejs.org et dans le menu en haut, tapez l
 En bas de la page, vous devriez avoir l'option pour l'installer directement dans windows comme ceci. Une fois dans l'instalation, acceptez les termes d'usages et acceptez le bouton qui permet d'installer les outils necesaires pour des modules npm.
 
 ## Installation NPM
+Normallement npm s'installe automatiquement avec node mais c'est possible que la version de soit pas la bonne. Entrez dans l'invite de commande et depuis vôtre répertoire de travail, vérifiez la version de chauque outil installé avec la commande -v. Si npm est dans une mauvaise version, vous pouvez la mettre à jour grâce à la commande "npm install -g npm@latest".
+<img width="549" height="180" alt="Capture d'écran 2025-08-19 103811" src="https://github.com/user-attachments/assets/43e58933-2123-491a-8854-b45fc2e8d524" />
+
+Voici le resultat que vous devriez avoir.
