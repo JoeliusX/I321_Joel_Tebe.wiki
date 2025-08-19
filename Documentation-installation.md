@@ -15,8 +15,10 @@ Une fois dans WebStorm, choisissez l'option Activate License et cliquez sur l'op
 
 Normalement maintenent vous devriez avoir la page de vienvenue dans Webstorm. Pour voir si tout est en orde, clonez le répositoire github et testez si tout fonctionne correctement.
 
-
 ## Installation Node.js
 Allez dans la page de NodeJs https://nodejs.org et dans le menu en haut, tapez l'option download.
+<img width="697" height="109" alt="Capture d'écran 2025-08-19 102049" src="https://github.com/user-attachments/assets/3a368a2d-719f-4c2b-9c6d-8337b1c7ab06" />
+
+En bas de la page, vous devriez avoir l'option pour l'installer directement dans windows comme ceci. Une fois dans l'instalation, acceptez les termes d'usages et acceptez le bouton qui permet d'installer les outils necesaires pour des modules npm.
 
 ## Installation NPM
