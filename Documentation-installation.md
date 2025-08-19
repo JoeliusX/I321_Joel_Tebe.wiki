@@ -8,7 +8,10 @@ Voici un exemple de la fenêtre que vous devriez obtenir à la fin
 
 ## Installation WebStorm
 Allez dans la page de Jetbrains https://www.jetbrains.com/fr-fr/webstorm/ puis cliquer sur le bouton Télécharger. Dans ce cas, faire cela nous donne déjà une bonne version de l'environement. Au moment de lancer le .exe téléchargé, vous pouvez selectioner le bouton du racourci pour le bureau de l'ordinateur mais appart ça vous pouvez laissé par defaut l'installation de base. 
-Une fois dans WebStorm, choisissez l'option Activate License et cliquez sur l'option en bleu "Register" pour vous connecter avec votre compte. Une fois connecté, retourné dans WebStorm et appuyé sur "Activer". Vous povez importer des choses des autres environements mais vous pouvez sauter cette partie. Normalement maintenent vous devriez avoir la page de vienvenue dans Webstorm. Pour voir si tout est en orde, clonez le répositoire github et testez si tout fonctionne correctement.
+Une fois dans WebStorm, choisissez l'option Activate License et cliquez sur l'option en bleu "Register" pour vous connecter avec votre compte. Une fois connecté, retourné dans WebStorm et appuyé sur "Activer". Vous povez importer des choses des autres environements mais vous pouvez sauter cette partie.
+
+<img width="776" height="394" alt="Capture d'écran 2025-08-19 100612" src="https://github.com/user-attachments/assets/48abcf90-2f6a-4738-9611-fb45b42c1ab4" />
+Normalement maintenent vous devriez avoir la page de vienvenue dans Webstorm. Pour voir si tout est en orde, clonez le répositoire github et testez si tout fonctionne correctement.
 
 
 ## Installation Node.js
