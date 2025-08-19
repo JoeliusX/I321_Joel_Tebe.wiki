@@ -1,14 +1,17 @@
 # Configuration de l'environnements de travail I-321
+Commençons par créer un répositoire de github. Entrez dans vôtre compte github et crée un nouveau répositoire avec le debut du nom "I321" (vous pouvez le completer comme vous voulez. Vous pourez utiliser ce répositoire directement pour tester le bon fonctionement du nouveau environement.
 
 ## Installation git
-
+Entrez dans la page de Git https://git-scm.com/downloads puis regardez dans la section de téléchargements l'option pour windows. Vérifiez bien que la version qui vous proposent est bien la version 2.51.0 au minimum. Si c'est le cas, cliquez sur l'option Git for Windows/x64 Setup. En executant le .exe, vous pouvez laisser tout par défaut dans l'installation. Une fois installé, lancez-le pour voir si il marche.
+<img width="649" height="366" alt="Capture d'écran 2025-08-19 094712" src="https://github.com/user-attachments/assets/add0a96d-8b53-47f5-8527-ca27ca0da0e6" />
+Voici un exemple de la fenêtre que vous devriez obtenir à la fin
 
 ## Installation WebStorm
 Allez dans la page de Jetbrains https://www.jetbrains.com/fr-fr/webstorm/ puis cliquer sur le bouton Télécharger. Dans ce cas, faire cela nous donne déjà une bonne version de l'environement. Au moment de lancer le .exe téléchargé, vous pouvez selectioner le bouton du racourci pour le bureau de l'ordinateur mais appart ça vous pouvez laissé par defaut l'installation de base. 
-Une fois dans WebStorm, choisissez l'option Activate License et cliquez sur l'option en bleu "Register" pour vous connecter avec votre compte. Une fois connecté, retourné dans WebStorm et appuyé sur "Activer". Vous povez importer des choses des autres environements mais vous pouvez sauter cette partie. Normalement maintenent vous devriez avoir la page de vienvenue dans Webstorm
+Une fois dans WebStorm, choisissez l'option Activate License et cliquez sur l'option en bleu "Register" pour vous connecter avec votre compte. Une fois connecté, retourné dans WebStorm et appuyé sur "Activer". Vous povez importer des choses des autres environements mais vous pouvez sauter cette partie. Normalement maintenent vous devriez avoir la page de vienvenue dans Webstorm. Pour voir si tout est en orde, clonez le répositoire github et testez si tout fonctionne correctement.
 
 
 ## Installation Node.js
-
+Allez dans la page de NodeJs https://nodejs.org et dans le menu en haut, tapez l'option download.
 
 ## Installation NPM
