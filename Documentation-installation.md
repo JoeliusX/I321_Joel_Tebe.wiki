@@ -44,12 +44,15 @@ Voici comment cela devrait être installé. Si besoin, redemarez WebStorm pour �
 Maintenent que NodeJs est bien installé, faisons de même pour express, ce qui nous permettra de nous aider avec les API plus tart. Vous devez juste suivre ces lignes de commandes dans le terminal de vôtre projet:
 
 mkdir myapp
+
 cd myapp
+
 npm init
 
 Cela créera un fichier package.json qui vous demandera de verifier ses paramètres par defaut. Vous vouvez laisser tout par defaut en appuyant sur Enter sauf au moment dans l'option "entry point: (index.js)" apparait. À ce moment, changez "index.js" par un nom de vôtre choix si vous voulez changer le nom du fichier principal. Une fois le fichier crée, tapez ces dernières lignes de commandes pour finir avec son installation:
 
 npm install express
+
 npm install
 
 Avec cela tout devrait être bon.
