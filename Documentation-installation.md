@@ -51,5 +51,4 @@ npm install express
 
 npm install
 
-Une fois tout installé, créez un gitignore au niveau du node_modules et écrivez à l'interieur de ce fichier "/node_modules. Avec cela tout devrait être bon.
-
+Une fois tout installé, créez un gitignore au niveau du node_modules et écrivez à l'interieur de ce fichier "/node_modules. Avec cela tout devrait être bon. Testez de mettre tout dans vôtre répertoire dans github pour verifier.
