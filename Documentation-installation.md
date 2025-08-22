@@ -43,9 +43,7 @@ Voici comment cela devrait être installé. Si besoin, redemarez WebStorm pour �
 
 Maintenent que NodeJs est bien installé, faisons de même pour express, ce qui nous permettra de nous aider avec les API plus tart. Vous devez juste suivre ces lignes de commandes dans le terminal de vôtre projet:
 
-mkdir myapp
-
-cd myapp
+cd .idea
 
 npm init
 
