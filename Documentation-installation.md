@@ -45,7 +45,7 @@ Maintenent que NodeJs est bien installé, faisons de même pour express, ce qui 
 
 npm init
 
-Cela créera un fichier package.json qui vous demandera de verifier ses paramètres par defaut. Vous vouvez laisser tout par defaut en appuyant sur Enter. Une fois le fichier crée, tapez ces dernières lignes de commandes pour finir avec son installation:
+Cela créera un fichier package.json qui vous demandera de verifier ses paramètres par defaut. Vous vouvez laisser tout par defaut en appuyant sur Enter sauf le premier paramètre qui est le nom (ajouter un nom au fichier). Une fois le fichier crée, tapez ces dernières lignes de commandes pour finir avec son installation:
 
 npm install express
 
