@@ -15,10 +15,15 @@ Puis accepter en écrivant "y" à chaque demande. Sinon, vous pouvez aussi l'ins
 Maintenent tout un environement de base aura du apparaitre. Voici tout le nouveau environement qui aurait dû apparaitre:
 
 .
+
 ├── app.js
+
 ├── bin
+
 │   └── www
+
 ├── package.json
+
 ├── public
 │   ├── images
 │   ├── javascripts
