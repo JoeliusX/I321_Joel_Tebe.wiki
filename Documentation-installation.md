@@ -43,13 +43,13 @@ Voici comment cela devrait être installé. Si besoin, redemarez WebStorm pour �
 
 Maintenent que NodeJs est bien installé, faisons de même pour express, ce qui nous permettra de nous aider avec les API plus tart. Vous devez juste suivre ces étapes dans le terminal de vôtre projet:
 
-npm init
+-npm init
 
 Cela créera un fichier package.json qui vous demandera de verifier ses paramètres par defaut. Vous vouvez laisser tout par defaut en appuyant sur Enter sauf le premier paramètre qui est le nom (ajouter un nom au fichier). Une fois le fichier crée, tapez ces dernières lignes de commandes pour finir avec son installation:
 
-npm install express
+-npm install express
 
-npm install
+-npm install
 
 Une fois tout installé, créez un gitignore au niveau du node_modules et écrivez à l'interieur de ce fichier "/node_modules. Avec cela tout devrait être bon. Testez de mettre tout dans vôtre répertoire dans github pour verifier.
 
@@ -58,12 +58,12 @@ Une fois tout installé, créez un gitignore au niveau du node_modules et écriv
 
 Pour aller plus vite, on va utilisez un outil de génération d’applications pour créer rapidement un squelette de l’application. POur cela, dans le terminal de vôtre projet webstorm, utilisez la commande suivante:
 
-npx express-generator
+-npx express-generator
 
 Puis accepter en écrivant "y" à chaque demande. Sinon, vous pouvez aussi l'installer manuellement et le lancer avec les commandes suivantes
 
-npm install -g express-generator
+-npm install -g express-generator
 
-express
+-express
 
 Maintenent tout un environement de base aura du apparaitre.
