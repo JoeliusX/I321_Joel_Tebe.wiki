@@ -32,7 +32,7 @@ Maintenent tout un environement de base aura du apparaitre. Voici tout le nouvea
 
 │   └── stylesheets
 
-│            └── style.css
+│   │└── style.css
 
 ├── routes
 
