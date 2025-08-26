@@ -25,14 +25,27 @@ Maintenent tout un environement de base aura du apparaitre. Voici tout le nouvea
 ├── package.json
 
 ├── public
+
 │   ├── images
+
 │   ├── javascripts
+
 │   └── stylesheets
+
 │       └── style.css
+
 ├── routes
+
 │   ├── index.js
+
 │   └── users.js
+
 └── views
+
     ├── error.pug
+
     ├── index.pug
+
     └── layout.pug
+
+
