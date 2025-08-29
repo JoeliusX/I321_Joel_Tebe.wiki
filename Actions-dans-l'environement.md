@@ -49,24 +49,30 @@ Maintenent tout un environement de base aura du apparaitre. Voici tout le nouvea
     └── layout.pug
 
 
-## Changement du app.js de base
+## Changement de la structure de base
 
-Dans l'environement donné par défaut de cette façon, on peut simplifier le fichier app.js pour pouvoir travailler plus facilement dans se qui nous concerne. Remplacez donc tout le code de ce fichiers par le code suivant:
+Dans l'environement donné par défaut de cette façon, on peut changer la structure donnée par defaut pour pouvoir travailler plus facilement dans se qui nous concerne. Changez donc l'infrastructure à celle-ci:
 
-const express = require('express')
+.
 
-const app = express()
+├── app.js
 
-app.get('/', (req, res) => {
+├── package.json
 
-    res.send('Hello World!')
+├── routes
 
-})
+│   ├── pizzaRoutes.js
 
-module.exports = app;
+├── models
 
-Vous pouvez le tester en lançant le programme avec la commande "npm run start" dans le terminal puis dans vôtre environement de test tel que postman dans ce cas, utiliser la commande GET avec le lien suivant:
+│   ├── pizzaModel.js
 
-http://localhost:3000/
+├── middlewares
 
-Si tout est correcte, vous receverez un "Hello "World!"
+│   ├── authMiddleware.js
+
+├── controllers
+
+│   ├── pizzaController.js
+
+Voici les changements à faire selon les fichiers donnés de base en tenant en compte aussi le sujet de nôtre projet.
